@@ -1,0 +1,41 @@
+name,type,location,potted,water_interval_days,fertilize_interval_days,trim_interval_days,soil_change_interval_days,sunlight_check,harvest_interval_days,notes
+Rose,flowering,outdoor,false,2,30,60,,false,,deadhead spent blooms weekly
+Hibiscus,flowering,outdoor,false,2,14,30,,false,,heavy feeder for continuous blooms
+Jasmine,flowering,outdoor,false,3,21,45,,false,,fragrant vine/shrub, likes support
+Marigold,flowering,outdoor,false,2,21,14,,false,,deadhead often to prolong blooming
+Daisy,flowering,outdoor,false,3,21,14,,false,,deadhead to encourage reblooming
+Periwinkle,flowering,outdoor,false,4,30,30,,false,,drought tolerant once established
+Night-blooming Jasmine,flowering,outdoor,false,3,30,60,,false,,fragrant shrub blooms at night
+Frangipani,flowering,outdoor,false,5,30,90,,false,,very drought tolerant, avoid overwatering
+Ixora,flowering,outdoor,false,3,30,45,,false,,likes consistent moisture and acidic soil
+Aglaonema,non-flowering,outdoor,false,7,30,60,,false,,in-ground garden bed, tolerates shade
+Dracaena,non-flowering,outdoor,false,7,30,60,,false,,in-ground garden bed, let topsoil dry between waterings
+Snake Plant,non-flowering,indoor,true,14,60,90,365,true,,very drought tolerant, avoid overwatering
+Money Plant,non-flowering,indoor,true,5,30,45,365,true,,pothos, easy to propagate in water
+ZZ Plant,non-flowering,indoor,true,14,60,90,365,true,,extremely drought tolerant
+Wandering Jew,non-flowering,outdoor,true,4,30,30,365,false,,fast growing trailing plant, in a pot outdoors
+Turtle Vine,non-flowering,outdoor,true,5,30,30,365,false,,succulent-like trailing plant, in a pot outdoors
+Cordyline Fruticosa,non-flowering,outdoor,true,5,30,60,365,false,,colorful foliage, potted outdoors
+Croton,non-flowering,indoor,true,4,30,60,365,true,,needs bright light for color, sensitive to moves
+Fern,non-flowering,indoor,true,3,30,45,365,true,,likes high humidity, avoid dry air
+Spider Plant,non-flowering,outdoor,false,5,30,45,,false,,in-ground, hardy, produces plantlets/"spiderettes"
+Song of India,non-flowering,indoor,true,7,30,60,365,true,,variegated dracaena relative, avoid harsh direct sun
+Banana,fruit,outdoor,false,3,30,30,,false,270,remove suckers and dead leaves regularly
+Mango,fruit,outdoor,false,7,90,180,,false,365,mature trees are drought tolerant, seasonal fruiting
+Guava,fruit,outdoor,false,5,60,90,,false,180,can fruit twice a year in good conditions
+Custard Apple,fruit,outdoor,false,5,60,90,,false,365,seasonal harvest, prune after fruiting
+Pineapple,fruit,outdoor,false,7,60,,,false,540,takes 18-24 months to fruit from planting
+Coconut,fruit,outdoor,false,7,90,,,false,50,mature palms fruit on a rolling ~45-60 day cycle
+Dragon Fruit,fruit,outdoor,false,7,30,60,,false,180,cactus type, needs trellis support
+Jackfruit,fruit,outdoor,false,7,90,180,,false,365,large tree, seasonal harvest
+Jamun,fruit,outdoor,false,7,90,180,,false,365,java plum, seasonal harvest
+Eggplant,vegetable,outdoor,false,2,21,14,,false,7,pick every few days once fruiting
+Tomato,vegetable,outdoor,false,2,14,7,,false,3,remove suckers weekly, pick as they ripen
+Garlic,vegetable,outdoor,false,4,30,,,false,270,single harvest ~8-9 months after planting
+Green Onion,vegetable,outdoor,false,2,21,,,false,21,cut and regrows for repeat harvests
+Ladyfinger,vegetable,outdoor,false,2,21,,,false,3,okra, fast growing pods, harvest young
+Taro,vegetable,outdoor,false,2,30,,,false,180,likes consistently moist soil
+Turmeric,vegetable,outdoor,false,4,45,,,false,270,harvested once rhizomes mature ~8-9 months
+Coriander,herb,outdoor,true,2,21,,365,false,7,cut outer leaves regularly to encourage growth
+Mint,herb,outdoor,true,2,21,14,365,false,7,invasive spreader, keep contained in pots
+Basil,herb,outdoor,true,2,21,14,365,false,7,pinch flowers to keep leaves productive
